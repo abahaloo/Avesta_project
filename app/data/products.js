@@ -1,0 +1,17 @@
+export const products = [
+  { id: 1, title: "محصول ۱", description: "توضیحات محصول ۱", price: "1,200,000", category: "لباس" },
+  { id: 2, title: "محصول ۲", description: "توضیحات محصول ۲", price: "850,000", category: "لباس" },
+  { id: 3, title: "محصول ۳", description: "توضیحات محصول ۳", price: "2,400,000", category: "کیف" },
+  { id: 4, title: "محصول ۴", description: "توضیحات محصول ۴", price: "1,050,000", category: "کیف" },
+  { id: 5, title: "محصول ۵", description: "توضیحات محصول ۵", price: "3,200,000", category: "اکسسوری" },
+  { id: 6, title: "محصول ۶", description: "توضیحات محصول ۶", price: "1,750,000", category: "اکسسوری" },
+  { id: 7, title: "محصول ۷", description: "توضیحات محصول ۷", price: "2,900,000", category: "عطر" },
+  { id: 8, title: "محصول ۸", description: "توضیحات محصول ۸", price: "1,300,000", category: "عطر" },
+  { id: 9, title: "محصول ۹", description: "توضیحات محصول ۹", price: "4,500,000", category: "جواهرات" },
+  { id: 10, title: "محصول ۱۰", description: "توضیحات محصول ۱۰", price: "2,150,000", category: "جواهرات" },
+  { id: 11, title: "محصول ۱۱", description: "توضیحات محصول ۱۱", price: "1,900,000", category: "لباس" },
+  { id: 12, title: "محصول ۱۲", description: "توضیحات محصول ۱۲", price: "3,750,000", category: "کیف" },
+  { id: 13, title: "محصول ۱۳", description: "توضیحات محصول ۱۳", price: "2,600,000", category: "اکسسوری" },
+  { id: 14, title: "محصول ۱۴", description: "توضیحات محصول ۱۴", price: "1,450,000", category: "عطر" },
+  { id: 15, title: "محصول ۱۵", description: "توضیحات محصول ۱۵", price: "5,200,000", category: "جواهرات" },
+];
